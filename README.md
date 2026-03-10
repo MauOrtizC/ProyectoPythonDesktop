@@ -16,3 +16,7 @@ hacer commit.
 5. Hacer 'Push origin' para subir los cambios al repositorio remoto. 
 6. Crear una nueva rama llamada 'feature/suma': - Agregar un nuevo archivo 'suma.py' que tenga una función que sume dos 
 números. - Hacer commit y push.
+7. Cambiar a la rama 'main' y hacer merge con 'feature/suma'. 
+8. Visualizar el historial de commits y archivos modificados. 
+Resultado esperado: manejo completo de un proyecto Python desde GitHub 
+Desktop.
